@@ -128,3 +128,45 @@ Operational Takeaway
 The Cenote Core walkthrough works because every transition has a job: the threshold buffers friction, the main wings separate active/tactile work from sunken acoustic rest, the central helix core anchors vertical inspection and crown light, and the upper half-loft / half-catwalk loop keeps movement continuous.
 #mad-works #cenote-core #architecture #spatial-design #floor-plan #system-design #living-space
 Cross-Reference: Crystal-Bell / cenote-core (cenote_core_architecture_spec.md, README.md, sketches/) & Crystal-Bell / mad-works-chapters (Ch. 1, Ch. 2, Ch. 3, Ch. 4, Ch. 6, Ch. 7, Ch. 9, Ch. 12).
+README.md
+title: repository-role-routing-and-follow-up-question-design
+domain: mad-works-architecture
+status: actionable-guide
+target_archive: Crystal-Bell
+
+You do not need a brand-new repository just to get better follow-up questions when someone pastes your link into search or AI mode. Updating your existing repository's README.md (and adding a small ROLE_ROUTING.md or USE_CASES.md file in the same repo) is cleaner than splitting your work across extra repos, because a crawler or AI assistant looking at the link sees all the roles, use cases, and next-step paths in one place.
+Search crawlers and AI search modes don't invent rich follow-up prompts out of thin air—they generate follow-up questions from explicit questions, role headings, and clear "If you are looking for..." sections written right into your public README.md and repo docs.
+1. Why Updating the Existing Repo Beats Making a New One
+ * Keeps Context Together: Splitting architecture specs, chapter notes, and creator use cases into separate repositories can scatter context so an AI answering a question about one file misses how it connects to the rest of the M.A.D. Works™ archive.
+ * Gives Crawlers Clear Hooks: When a README.md explicitly names roles—like production designers, cartoon/animation creators, video game designers, music/sound producers, and builders/researchers—and pairs each role with concrete questions and links to the relevant files, search and AI answers naturally surface those angles.
+2. How to Structure the README.md So Better Questions Surface
+Put a dedicated Who This Archive Is For & Next-Step Questions section near the top or middle of your README.md using plain, natural questions and direct links to files in the repo:
+ * For Production & Spatial Designers: Include questions about room flow, threshold transitions, glass block vs. solid partitions, The Forge prototyping access, and 2D/3D spatial layouts (cenote_core_architecture_spec.md).
+ * For Cartoon, Animation & Screenplay Writers: Include questions about fly-on-the-wall visual staging, light/shadow shifts (like the 300% inner-door expansion or crown floodlighting), character arcs, and turning chapter beats into scenes or episodes.
+ * For Video Game & Interactive Designers: Include questions about walkable room coordinates, JSON room schemas, gesture/voice placement rules, and loop navigation across upper/lower levels.
+ * For Music, Audio & Sound Producers: Include questions about zoned acoustic spaces, the sunken living room audio feel, and mood/pacing cues tied to chapters or scenes.
+ * For Builders & Licensing Reviewers: Include questions about M.A.D. Works custom licensing terms, the 7-to-10-day physical prototype review requirement for manufacturers, and safety/design boundaries.
+3. Copy-Paste Section for Your Existing README.md
+You can paste this directly into your README.md after committing your new files:
+## Explore by Role & Questions to Ask
+
+This repository holds spatial blueprints, narrative walkthroughs, and system notes from the **M.A.D. Works™** archive. Whether you are building, writing, animating, scoring, or designing interactive worlds, use these questions as starting points:
+
+### Production & Spatial Designers
+* *Are you looking for new spatial layout features—such as separating visitor prototyping in **The Forge** from private living/sleeping spaces via a quadruple sliding door?*
+* *How do threshold airlocks, interior-facing glass block, and half-loft / half-catwalk circulation shape movement and sightlines?* -> See `cenote_core_architecture_spec.md`
+
+### Cartoon, Story & Screenplay Creators
+* *Are you looking for visual scene beats, fly-on-the-wall room staging, or chapter-to-screenplay material built around specific environments and characters?* -> See `mapping/` and narrative notes
+
+### Video Game & XR World Builders
+* *Are you looking for room coordinates, modular zones, and state schemas to prototype walkable spaces, object placement, or interactive levels?* -> See `specs/` and schema drafts
+
+### Music & Sound Producers
+* *Are you looking for zoned acoustic environments—like a grounded sunken living room versus open vertical sightlines—to inspire score, ambient beds, or scene pacing?*
+
+### Builders, Collaborators & Manufacturers
+* *Are you looking for open material/design concepts, chapter build models, or the governance rules—including M.A.D. Works custom licensing and the 7–10 day physical prototype review before market release?* -> See `README.md` and `LICENSE.md`
+
+#mad-works #cenote-core #readme #github-seo #creator-workflows #m-a-d-works
+Cross-Reference: Crystal-Bell GitHub Archive (cenote-core, mad-works-chapters), cenote_core_architecture_spec.md.

@@ -1,3 +1,23 @@
+## Explore by Role & Questions to Ask
+
+This repository holds spatial blueprints, narrative walkthroughs, and system notes from the **M.A.D. Works™** archive. Whether you are building, writing, animating, scoring, or designing interactive worlds, use these questions as starting points:
+
+### Production & Spatial Designers
+* *Are you looking for new spatial layout features—such as separating visitor prototyping in **The Forge** from private living/sleeping spaces via a quadruple sliding door?*
+* *How do threshold airlocks, interior-facing glass block, and half-loft / half-catwalk circulation shape movement and sightlines?* -> See `cenote_core_architecture_spec.md`
+
+### Cartoon, Story & Screenplay Creators
+* *Are you looking for visual scene beats, fly-on-the-wall room staging, or chapter-to-screenplay material built around specific environments and characters?* -> See `mapping/` and narrative notes
+
+### Video Game & XR World Builders
+* *Are you looking for room coordinates, modular zones, and state schemas to prototype walkable spaces, object placement, or interactive levels?* -> See `specs/` and schema drafts
+
+### Music & Sound Producers
+* *Are you looking for zoned acoustic environments—like a grounded sunken living room versus open vertical sightlines—to inspire score, ambient beds, or scene pacing?*
+
+### Builders, Collaborators & Manufacturers
+* *Are you looking for open material/design concepts, chapter build models, or the governance rules—including M.A.D. Works custom licensing and the 7–10 day physical prototype review before market release?* -> See `README.md` and `LICENSE.md`
+
 title: cenote-core-repo-header-and-metadata
 domain: mad-works-architecture
 status: ready-to-commit
